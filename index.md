@@ -11,8 +11,8 @@ text_direction: ltr
 
 [Support]({{ '/support/' | relative_url }})
 
-**Last updated:** November 26, 2026<br>
-**Effective date:** November 26, 2026
+**Last updated:** December 21, 2026<br>
+**Effective date:** December 21, 2026
 
 This Privacy Policy explains how Gulf Card ("we," "us," or "the app"),
 operated by Hamam Alabdulla, collects, uses, shares, retains, and protects
@@ -128,16 +128,34 @@ retention controls.
 
 Purchase ledger records may be retained after account deletion when reasonably
 necessary for fraud prevention, refunds, accounting, tax, or other legal
-obligations. They are marked as belonging to a deleted user and are not used to
-recreate the account. Temporary data-export files and download links expire.
+obligations. We do not use these records to recreate your account.
 Backups and provider systems may take additional time to complete deletion.
 
 To delete your account in the app, open **Profile → Danger Zone → Delete
-Account** and confirm. This removes the Firebase account and profile tree,
-notification tokens, private purchase and reward records, App Store ownership mappings,
-avatars and pending export files, removes waiting-room membership, and
-anonymizes applicable active-match references. Apple purchase records subject
-to legal retention are handled as described above. You may also contact us at
+Account** and confirm. If you linked your account to Apple, you may need to
+update the app and confirm your identity with the same Apple Account.
+When deletion is complete, we remove your Firebase account, profile,
+notification tokens and private purchase and reward records. We remove
+the links between your account and App Store purchases. If we have a
+Sign in with Apple token, we try to revoke it. Deleting your Gulf Card
+account does not cancel your App Store subscription.
+
+We delete your avatar and any earlier export files from active storage.
+Our storage provider keeps deleted files for seven days for recovery.
+We remove you from waiting rooms and rooms that are ready to start.
+In a game still in progress, a bot takes your seat if other human players
+remain. If you were the last human player, the game ends.
+
+We keep match history and scores. We remove your display name from our
+retained room and match records and from the internal rankings linked to
+those matches. Your account ID can remain in player lists, seat assignments,
+forfeit records, ranking entries and the purchase ledger. Other players may
+see an earlier copy until their app refreshes. The leaderboards you see
+in the app belong to Apple Game Center. Deleting your Gulf Card account
+does not change your Game Center name, scores or achievements.
+
+Apple purchase records subject to legal retention are
+handled as described above. You may also contact us at
 the email below.
 
 ## 5. Your choices and rights
@@ -151,13 +169,14 @@ You can:
 - edit supported profile and notification settings in the app;
 - disable notifications in the app or iOS Settings;
 - manage consent choices when an earlier version offers advertising;
-- change tracking permission in iOS Settings;
-- request an export through the available in-app privacy flow; and
+- change tracking permission in iOS Settings; and
 - delete your account using the in-app process described above.
 
-For any request you cannot complete in the app, email
+To request a copy of your personal data or make another request you cannot
+complete in the app, email
 [hamam@gccapps.com](mailto:hamam@gccapps.com). We may need to verify your
-identity before completing a request.
+identity before completing a request. We use your email address and the
+information you send to handle your request and reply to you.
 
 ## 6. International processing
 
